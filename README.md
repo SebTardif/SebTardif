@@ -44,9 +44,9 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [fix(themes): sniff SVG bytes in one pass](https://github.com/milind-soni/OpenMausBot/pull/7393) in **milind-soni/OpenMausBot**
+- [fix(images): refuse metadata and unique-local custom image URLs](https://github.com/milind-soni/OpenMausBot/pull/4964) in **milind-soni/OpenMausBot**
+- [Fail registerClients when a client registration is rejected](https://github.com/quarkusio/quarkus/pull/58821) in **quarkusio/quarkus**
 - [fix(cpu): scale Apple M4 and later clocks from kHz](https://github.com/shirou/gopsutil/pull/2215) in **shirou/gopsutil**
-- [Report an unusable JPA security password as a server error](https://github.com/quarkusio/quarkus/pull/58549) in **quarkusio/quarkus**
 - [New version: Wiremux.Wiremux version 0.11.16](https://github.com/microsoft/winget-pkgs/pull/491564) in **microsoft/winget-pkgs**
 - [fix: dispose owned scroll controllers and floating-cursor timer](https://github.com/reqable/re-editor/pull/119) in **reqable/re-editor**
 - [fix: a portless private gateway canvas page does not load](https://github.com/openclaw/openclaw-windows-node/pull/2230) in **openclaw/openclaw-windows-node**

@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [core/mvcc: do not retry a group commit whose owner already rolled back](https://github.com/tursodatabase/turso/pull/12331) in **tursodatabase/turso**
-- [The working line no longer stalls on a long tool name](https://github.com/milind-soni/OpenMausBot/pull/8074) in **milind-soni/OpenMausBot**
-- [Fail registerClients when a client registration is rejected](https://github.com/quarkusio/quarkus/pull/58821) in **quarkusio/quarkus**
-- [fix(cpu): scale Apple M4 and later clocks from kHz](https://github.com/shirou/gopsutil/pull/2215) in **shirou/gopsutil**
-- [New version: Wiremux.Wiremux version 0.11.16](https://github.com/microsoft/winget-pkgs/pull/491564) in **microsoft/winget-pkgs**
-- [fix: dispose owned scroll controllers and floating-cursor timer](https://github.com/reqable/re-editor/pull/119) in **reqable/re-editor**
+- [fix(openclaw-id): refuse inherited member account names](https://github.com/openclaw/openclaw/pull/204106) in **openclaw/openclaw**
+- [fix: reject a pack index whose object count does not fit](https://github.com/isomorphic-git/isomorphic-git/pull/2536) in **isomorphic-git/isomorphic-git**
+- [fix: keep a Promise abort reason on AbortSignal](https://github.com/lxsmnsyc/seroval/pull/356) in **lxsmnsyc/seroval**
+- [fix: an A2UI data model ignores the 64-surface cap](https://github.com/openclaw/openclaw-windows-node/pull/2241) in **openclaw/openclaw-windows-node**
+- [Keep the enclosing path when a nested WebSocket path ends with a slash](https://github.com/quarkusio/quarkus/pull/58939) in **quarkusio/quarkus**
+- [fix(agent): bound bundle downloads and remove failed temp dirs](https://github.com/dsx-ai-factory/nvke/pull/2226) in **dsx-ai-factory/nvke**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 644 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 646 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

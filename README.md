@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [fix(openclaw-id): refuse inherited member account names](https://github.com/openclaw/openclaw/pull/204106) in **openclaw/openclaw**
-- [fix: reject a pack index whose object count does not fit](https://github.com/isomorphic-git/isomorphic-git/pull/2536) in **isomorphic-git/isomorphic-git**
-- [fix: keep a Promise abort reason on AbortSignal](https://github.com/lxsmnsyc/seroval/pull/356) in **lxsmnsyc/seroval**
+- [Expand three-digit theme colors](https://github.com/trishume/syntect/pull/723) in **trishume/syntect**
+- [fix: release consumed frame chunk buffers](https://github.com/lxsmnsyc/seroval/pull/371) in **lxsmnsyc/seroval**
+- [fix(control-ui): confirm retries of blocked goals](https://github.com/openclaw/openclaw/pull/192883) in **openclaw/openclaw**
+- [delete: keep the permission bits of the archive](https://github.com/isaacs/node-tar/pull/481) in **isaacs/node-tar**
+- [fix: stop pack inflation past the declared object size](https://github.com/isomorphic-git/isomorphic-git/pull/2535) in **isomorphic-git/isomorphic-git**
 - [fix: an A2UI data model ignores the 64-surface cap](https://github.com/openclaw/openclaw-windows-node/pull/2241) in **openclaw/openclaw-windows-node**
-- [Keep the enclosing path when a nested WebSocket path ends with a slash](https://github.com/quarkusio/quarkus/pull/58939) in **quarkusio/quarkus**
-- [fix(agent): bound bundle downloads and remove failed temp dirs](https://github.com/dsx-ai-factory/nvke/pull/2226) in **dsx-ai-factory/nvke**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 646 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 649 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

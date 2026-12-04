@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [New version: Wiremux.Wiremux version 0.11.17](https://github.com/microsoft/winget-pkgs/pull/496771) in **microsoft/winget-pkgs**
+- [mtime: floor a fraction before 1970](https://github.com/isaacs/node-tar/pull/486) in **isaacs/node-tar**
 - [Expand three-digit theme colors](https://github.com/trishume/syntect/pull/723) in **trishume/syntect**
 - [fix: release consumed frame chunk buffers](https://github.com/lxsmnsyc/seroval/pull/371) in **lxsmnsyc/seroval**
 - [fix(control-ui): confirm retries of blocked goals](https://github.com/openclaw/openclaw/pull/192883) in **openclaw/openclaw**
-- [delete: keep the permission bits of the archive](https://github.com/isaacs/node-tar/pull/481) in **isaacs/node-tar**
 - [fix: stop pack inflation past the declared object size](https://github.com/isomorphic-git/isomorphic-git/pull/2535) in **isomorphic-git/isomorphic-git**
-- [fix: an A2UI data model ignores the 64-surface cap](https://github.com/openclaw/openclaw-windows-node/pull/2241) in **openclaw/openclaw-windows-node**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

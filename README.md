@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [[disk][linux]: trim the newline from sysfs model and serial](https://github.com/shirou/gopsutil/pull/2236) in **shirou/gopsutil**
+- [[process]: count only user and system time in CPUPercent](https://github.com/shirou/gopsutil/pull/2233) in **shirou/gopsutil**
+- [New version: Wiremux.Wiremux version 0.11.19](https://github.com/microsoft/winget-pkgs/pull/497984) in **microsoft/winget-pkgs**
+- [fix(cli): confirm the activated process for app switch --verify](https://github.com/openclaw/Peekaboo/pull/1208) in **openclaw/Peekaboo**
 - [fix: install the patched command launcher for the screenshot report](https://github.com/openclaw/openclaw-windows-node/pull/2436) in **openclaw/openclaw-windows-node**
-- [New version: Wiremux.Wiremux version 0.11.18](https://github.com/microsoft/winget-pkgs/pull/497440) in **microsoft/winget-pkgs**
 - [[GHSA-4grx-2x9w-596c] Extend last_affected through rsa 0.10.0-rc.18](https://github.com/github/advisory-database/pull/9471) in **github/advisory-database**
-- [fix(windows): keep CoreGraphics bounds when Accessibility geometry is missing](https://github.com/openclaw/Peekaboo/pull/1192) in **openclaw/Peekaboo**
 - [mtime: floor a fraction before 1970](https://github.com/isaacs/node-tar/pull/486) in **isaacs/node-tar**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 653 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 654 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

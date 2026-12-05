@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [[GHSA-c38w-74pg-36hr] Extend last_affected through rsa 0.10.0-rc.18](https://github.com/github/advisory-database/pull/9470) in **github/advisory-database**
-- [New version: Wiremux.Wiremux version 0.11.17](https://github.com/microsoft/winget-pkgs/pull/496771) in **microsoft/winget-pkgs**
+- [New version: Wiremux.Wiremux version 0.11.18](https://github.com/microsoft/winget-pkgs/pull/497440) in **microsoft/winget-pkgs**
+- [[GHSA-4grx-2x9w-596c] Extend last_affected through rsa 0.10.0-rc.18](https://github.com/github/advisory-database/pull/9471) in **github/advisory-database**
+- [fix(windows): keep CoreGraphics bounds when Accessibility geometry is missing](https://github.com/openclaw/Peekaboo/pull/1192) in **openclaw/Peekaboo**
 - [mtime: floor a fraction before 1970](https://github.com/isaacs/node-tar/pull/486) in **isaacs/node-tar**
 - [Expand three-digit theme colors](https://github.com/trishume/syntect/pull/723) in **trishume/syntect**
 - [fix: release consumed frame chunk buffers](https://github.com/lxsmnsyc/seroval/pull/371) in **lxsmnsyc/seroval**
-- [fix(control-ui): confirm retries of blocked goals](https://github.com/openclaw/openclaw/pull/192883) in **openclaw/openclaw**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 649 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 650 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

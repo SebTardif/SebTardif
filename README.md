@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix(deps): drop the expired cross-spawn release-age exception](https://github.com/openclaw/openclaw-enterprise/pull/8355) in **openclaw/openclaw-enterprise**
 - [fix: keep a dry-run with a platform skip from reading as a pass](https://github.com/openclaw/Kova/pull/292) in **openclaw/Kova**
 - [fix(linux): preserve daemon sockets and attention during splashes](https://github.com/steipete/Nameplate/pull/50) in **steipete/Nameplate**
 - [fix: mask nostr keys and webhook URLs in the config editor](https://github.com/openclaw/openclaw-windows-node/pull/2456) in **openclaw/openclaw-windows-node**
 - [[process]: count only user and system time in CPUPercent](https://github.com/shirou/gopsutil/pull/2233) in **shirou/gopsutil**
 - [New version: Wiremux.Wiremux version 0.11.19](https://github.com/microsoft/winget-pkgs/pull/497984) in **microsoft/winget-pkgs**
-- [fix(cli): confirm the activated process for app switch --verify](https://github.com/openclaw/Peekaboo/pull/1208) in **openclaw/Peekaboo**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 657 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 659 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

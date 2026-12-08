@@ -44,9 +44,9 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix(companion): cancel the previous pairing replay timer](https://github.com/milind-soni/OpenMausBot/pull/9045) in **milind-soni/OpenMausBot**
 - [fix: use promtool for listenLocal health probes](https://github.com/prometheus-operator/prometheus-operator/pull/8672) in **prometheus-operator/prometheus-operator**
 - [Add missing defer summarize(req) in UninstallRemediation](https://github.com/fluxcd/helm-controller/pull/1491) in **fluxcd/helm-controller**
-- [Give desktop encrypted streams the phone relay's deadlines](https://github.com/milind-soni/OpenMausBot/pull/8578) in **milind-soni/OpenMausBot**
 - [fix(deps): drop the expired cross-spawn release-age exception](https://github.com/openclaw/openclaw-enterprise/pull/8355) in **openclaw/openclaw-enterprise**
 - [fix: keep a dry-run with a platform skip from reading as a pass](https://github.com/openclaw/Kova/pull/292) in **openclaw/Kova**
 - [fix(linux): preserve daemon sockets and attention during splashes](https://github.com/steipete/Nameplate/pull/50) in **steipete/Nameplate**

@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix: keep rule volume names within 63 characters](https://github.com/prometheus-operator/prometheus-operator/pull/9067) in **prometheus-operator/prometheus-operator**
+- [Clear an unparsable Helm chart status](https://github.com/fluxcd/helm-controller/pull/1666) in **fluxcd/helm-controller**
+- [fix: keep an oversized unscoped slug ambiguous](https://github.com/openclaw/clawhub/pull/5147) in **openclaw/clawhub**
 - [fix: keep a chat link with a username from opening in the browser](https://github.com/openclaw/openclaw-windows-node/pull/2510) in **openclaw/openclaw-windows-node**
 - [fix(companion): cancel the previous pairing replay timer](https://github.com/milind-soni/OpenMausBot/pull/9045) in **milind-soni/OpenMausBot**
-- [fix: use promtool for listenLocal health probes](https://github.com/prometheus-operator/prometheus-operator/pull/8672) in **prometheus-operator/prometheus-operator**
-- [Add missing defer summarize(req) in UninstallRemediation](https://github.com/fluxcd/helm-controller/pull/1491) in **fluxcd/helm-controller**
 - [fix(deps): drop the expired cross-spawn release-age exception](https://github.com/openclaw/openclaw-enterprise/pull/8355) in **openclaw/openclaw-enterprise**
-- [fix: keep a dry-run with a platform skip from reading as a pass](https://github.com/openclaw/Kova/pull/292) in **openclaw/Kova**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 660 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 662 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

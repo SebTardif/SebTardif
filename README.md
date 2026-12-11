@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [New version: Craftbag.Craftbag version 0.5.0](https://github.com/microsoft/winget-pkgs/pull/503881) in **microsoft/winget-pkgs**
+- [Keep the enclosing path when a nested WebSocket path ends with a slash](https://github.com/quarkusio/quarkus/pull/58939) in **quarkusio/quarkus**
 - [fix: an IPv6 discovered gateway cannot be added](https://github.com/openclaw/openclaw-windows-node/pull/2239) in **openclaw/openclaw-windows-node**
-- [New version: Craftbag.Craftbag version 0.3.6](https://github.com/microsoft/winget-pkgs/pull/502998) in **microsoft/winget-pkgs**
 - [Re-queue Issuer/ClusterIssuer on ACME DNS-01 solver Secret events](https://github.com/cert-manager/cert-manager/pull/9042) in **cert-manager/cert-manager**
 - [chore: stop storing a new Control UI translation snapshot on every push](https://github.com/openclaw/openclaw/pull/217126) in **openclaw/openclaw**
 - [operator attune (0.1.41)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12289) in **redhat-openshift-ecosystem/community-operators-prod**
-- [operator attune (0.1.41)](https://github.com/k8s-operatorhub/community-operators/pull/10170) in **k8s-operatorhub/community-operators**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

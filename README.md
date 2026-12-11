@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix: an IPv6 discovered gateway cannot be added](https://github.com/openclaw/openclaw-windows-node/pull/2239) in **openclaw/openclaw-windows-node**
+- [New version: Craftbag.Craftbag version 0.3.6](https://github.com/microsoft/winget-pkgs/pull/502998) in **microsoft/winget-pkgs**
+- [Re-queue Issuer/ClusterIssuer on ACME DNS-01 solver Secret events](https://github.com/cert-manager/cert-manager/pull/9042) in **cert-manager/cert-manager**
+- [chore: stop storing a new Control UI translation snapshot on every push](https://github.com/openclaw/openclaw/pull/217126) in **openclaw/openclaw**
+- [operator attune (0.1.41)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12289) in **redhat-openshift-ecosystem/community-operators-prod**
 - [operator attune (0.1.41)](https://github.com/k8s-operatorhub/community-operators/pull/10170) in **k8s-operatorhub/community-operators**
-- [fix: let script cron background exec return while the command keeps running](https://github.com/openclaw/openclaw/pull/210836) in **openclaw/openclaw**
-- [fix: keep a repeated older chat message when its identity differs](https://github.com/openclaw/openclaw-windows-node/pull/2483) in **openclaw/openclaw-windows-node**
-- [fix: keep rule volume names within 63 characters](https://github.com/prometheus-operator/prometheus-operator/pull/9067) in **prometheus-operator/prometheus-operator**
-- [Clear an unparsable Helm chart status](https://github.com/fluxcd/helm-controller/pull/1666) in **fluxcd/helm-controller**
-- [fix: keep an oversized unscoped slug ambiguous](https://github.com/openclaw/clawhub/pull/5147) in **openclaw/clawhub**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 663 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 667 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

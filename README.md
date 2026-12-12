@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [New version: Craftbag.Craftbag version 0.5.0](https://github.com/microsoft/winget-pkgs/pull/503881) in **microsoft/winget-pkgs**
-- [Keep the enclosing path when a nested WebSocket path ends with a slash](https://github.com/quarkusio/quarkus/pull/58939) in **quarkusio/quarkus**
-- [fix: an IPv6 discovered gateway cannot be added](https://github.com/openclaw/openclaw-windows-node/pull/2239) in **openclaw/openclaw-windows-node**
-- [Re-queue Issuer/ClusterIssuer on ACME DNS-01 solver Secret events](https://github.com/cert-manager/cert-manager/pull/9042) in **cert-manager/cert-manager**
-- [chore: stop storing a new Control UI translation snapshot on every push](https://github.com/openclaw/openclaw/pull/217126) in **openclaw/openclaw**
-- [operator attune (0.1.41)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12289) in **redhat-openshift-ecosystem/community-operators-prod**
+- [[winservices]: return an error when the service handle is not open](https://github.com/shirou/gopsutil/pull/2250) in **shirou/gopsutil**
+- [fix: wait for the canvas tab presenter before moving the remaining surface](https://github.com/openclaw/openclaw-windows-node/pull/2536) in **openclaw/openclaw-windows-node**
+- [fix: preserve copy sources, specific URL rules, and prose](https://github.com/steipete/Trimmy/pull/78) in **steipete/Trimmy**
+- [fix(fleet): harden token parent ownership and ACL checks](https://github.com/steipete/agent-scripts/pull/70) in **steipete/agent-scripts**
+- [fix: fail watches and malformed cancellation responses](https://github.com/steipete/inngest/pull/41) in **steipete/inngest**
+- [fix(render): keep component output within terminal width](https://github.com/steipete/TauTUI/pull/30) in **steipete/TauTUI**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 667 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 672 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

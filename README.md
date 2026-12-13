@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [New version: Wiremux.Wiremux version 0.11.20](https://github.com/microsoft/winget-pkgs/pull/504940) in **microsoft/winget-pkgs**
+- [fix(input): stop zero-delay pointer loops when cancelled](https://github.com/openclaw/Peekaboo/pull/1217) in **openclaw/Peekaboo**
 - [[winservices]: return an error when the service handle is not open](https://github.com/shirou/gopsutil/pull/2250) in **shirou/gopsutil**
 - [fix: wait for the canvas tab presenter before moving the remaining surface](https://github.com/openclaw/openclaw-windows-node/pull/2536) in **openclaw/openclaw-windows-node**
 - [fix: preserve copy sources, specific URL rules, and prose](https://github.com/steipete/Trimmy/pull/78) in **steipete/Trimmy**
 - [fix(fleet): harden token parent ownership and ACL checks](https://github.com/steipete/agent-scripts/pull/70) in **steipete/agent-scripts**
-- [fix: fail watches and malformed cancellation responses](https://github.com/steipete/inngest/pull/41) in **steipete/inngest**
-- [fix(render): keep component output within terminal width](https://github.com/steipete/TauTUI/pull/30) in **steipete/TauTUI**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 672 merged pull requests in 79 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 676 merged pull requests in 79 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

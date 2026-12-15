@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix(barchart): prevent u16 overflow panics with very large inputs](https://github.com/ratatui/ratatui/pull/2950) in **ratatui/ratatui**
+- [New version: Wiremux.Wiremux version 0.11.23](https://github.com/microsoft/winget-pkgs/pull/506600) in **microsoft/winget-pkgs**
 - [Quote a WSL script's working directory before bash sees it](https://github.com/greenfield-inc/Pane/pull/2099) in **greenfield-inc/Pane**
-- [New version: Wiremux.Wiremux version 0.11.22](https://github.com/microsoft/winget-pkgs/pull/506308) in **microsoft/winget-pkgs**
 - [fix: keep a loopback widget view ticket off the HTTP proxy](https://github.com/openclaw/openclaw-windows-node/pull/2398) in **openclaw/openclaw-windows-node**
 - [Keep one anchor when renaming a key after a comment](https://github.com/jelmer/yaml-edit/pull/410) in **jelmer/yaml-edit**
 - [Use the GraphQL operationName query parameter](https://github.com/quarkusio/quarkus/pull/59331) in **quarkusio/quarkus**
-- [fix(deps): bump Req and Mint past HIGH client CVEs](https://github.com/openclaw/caclawphony/pull/10) in **openclaw/caclawphony**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

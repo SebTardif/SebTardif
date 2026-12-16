@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [New version: Wiremux.Wiremux version 0.12.0](https://github.com/microsoft/winget-pkgs/pull/507589) in **microsoft/winget-pkgs**
+- [fix: list skipped reports correctly and refresh dependencies](https://github.com/openclaw/Kova/pull/293) in **openclaw/Kova**
+- [Use the GraphQL operationName query parameter](https://github.com/quarkusio/quarkus/pull/59331) in **quarkusio/quarkus**
 - [fix(barchart): prevent u16 overflow panics with very large inputs](https://github.com/ratatui/ratatui/pull/2950) in **ratatui/ratatui**
-- [New version: Wiremux.Wiremux version 0.11.23](https://github.com/microsoft/winget-pkgs/pull/506600) in **microsoft/winget-pkgs**
 - [Quote a WSL script's working directory before bash sees it](https://github.com/greenfield-inc/Pane/pull/2099) in **greenfield-inc/Pane**
 - [fix: keep a loopback widget view ticket off the HTTP proxy](https://github.com/openclaw/openclaw-windows-node/pull/2398) in **openclaw/openclaw-windows-node**
-- [Keep one anchor when renaming a key after a comment](https://github.com/jelmer/yaml-edit/pull/410) in **jelmer/yaml-edit**
-- [Use the GraphQL operationName query parameter](https://github.com/quarkusio/quarkus/pull/59331) in **quarkusio/quarkus**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 679 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 680 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [kubeadm: fail when a static Pod patch does not produce a Pod](https://github.com/kubernetes/kubernetes/pull/145064) in **kubernetes/kubernetes**
+- [Document ProcessContainer termination waits](https://github.com/microsoft/mxc/pull/1908) in **microsoft/mxc**
+- [Re-queue Issuer/ClusterIssuer on ACME DNS-01 solver Secret events](https://github.com/cert-manager/cert-manager/pull/9042) in **cert-manager/cert-manager**
 - [AWS DynamoDB Scaler: Return an error for a mistyped expressionAttributeValues value](https://github.com/kedacore/keda/pull/8480) in **kedacore/keda**
 - [New version: Wiremux.Wiremux version 0.11.21](https://github.com/microsoft/winget-pkgs/pull/505619) in **microsoft/winget-pkgs**
 - [operator attune (0.1.42)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12417) in **redhat-openshift-ecosystem/community-operators-prod**
-- [operator attune (0.1.42)](https://github.com/k8s-operatorhub/community-operators/pull/10289) in **k8s-operatorhub/community-operators**
-- [fix(openshell): stop provider inventory when a page token repeats](https://github.com/openclaw/openclaw-enterprise/pull/8430) in **openclaw/openclaw-enterprise**
-- [fix: list skipped reports correctly and refresh dependencies](https://github.com/openclaw/Kova/pull/293) in **openclaw/Kova**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

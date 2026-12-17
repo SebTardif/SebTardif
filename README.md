@@ -44,10 +44,10 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [New version: Patchloom.Patchloom version 0.39.0](https://github.com/microsoft/winget-pkgs/pull/507504) in **microsoft/winget-pkgs**
 - [operator attune (0.1.42)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12417) in **redhat-openshift-ecosystem/community-operators-prod**
 - [operator attune (0.1.42)](https://github.com/k8s-operatorhub/community-operators/pull/10289) in **k8s-operatorhub/community-operators**
 - [fix(openshell): stop provider inventory when a page token repeats](https://github.com/openclaw/openclaw-enterprise/pull/8430) in **openclaw/openclaw-enterprise**
-- [New version: Wiremux.Wiremux version 0.12.0](https://github.com/microsoft/winget-pkgs/pull/507589) in **microsoft/winget-pkgs**
 - [fix: list skipped reports correctly and refresh dependencies](https://github.com/openclaw/Kova/pull/293) in **openclaw/Kova**
 - [Use the GraphQL operationName query parameter](https://github.com/quarkusio/quarkus/pull/59331) in **quarkusio/quarkus**
 <!-- RECENT-PRS-END -->

@@ -44,7 +44,7 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [New version: Patchloom.Patchloom version 0.39.0](https://github.com/microsoft/winget-pkgs/pull/507504) in **microsoft/winget-pkgs**
+- [New version: Wiremux.Wiremux version 0.11.21](https://github.com/microsoft/winget-pkgs/pull/505619) in **microsoft/winget-pkgs**
 - [operator attune (0.1.42)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12417) in **redhat-openshift-ecosystem/community-operators-prod**
 - [operator attune (0.1.42)](https://github.com/k8s-operatorhub/community-operators/pull/10289) in **k8s-operatorhub/community-operators**
 - [fix(openshell): stop provider inventory when a page token repeats](https://github.com/openclaw/openclaw-enterprise/pull/8430) in **openclaw/openclaw-enterprise**

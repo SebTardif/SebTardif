@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix: refuse a Teams callback that has no Entra tenant](https://github.com/openclaw/openclaw-enterprise/pull/8927) in **openclaw/openclaw-enterprise**
 - [kubeadm: fail when a static Pod patch does not produce a Pod](https://github.com/kubernetes/kubernetes/pull/145064) in **kubernetes/kubernetes**
 - [Document ProcessContainer termination waits](https://github.com/microsoft/mxc/pull/1908) in **microsoft/mxc**
 - [Re-queue Issuer/ClusterIssuer on ACME DNS-01 solver Secret events](https://github.com/cert-manager/cert-manager/pull/9042) in **cert-manager/cert-manager**
 - [AWS DynamoDB Scaler: Return an error for a mistyped expressionAttributeValues value](https://github.com/kedacore/keda/pull/8480) in **kedacore/keda**
 - [New version: Wiremux.Wiremux version 0.11.21](https://github.com/microsoft/winget-pkgs/pull/505619) in **microsoft/winget-pkgs**
-- [operator attune (0.1.42)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12417) in **redhat-openshift-ecosystem/community-operators-prod**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 681 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 682 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

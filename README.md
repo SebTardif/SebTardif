@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [Cap the tunnelblickd client wait with CLOCK_UPTIME_RAW](https://github.com/Tunnelblick/Tunnelblick/pull/968) in **Tunnelblick/Tunnelblick**
 - [[process][linux]: use the SigQ queued count for pending signals](https://github.com/shirou/gopsutil/pull/2240) in **shirou/gopsutil**
 - [fix: refuse a Teams callback that has no Entra tenant](https://github.com/openclaw/openclaw-enterprise/pull/8927) in **openclaw/openclaw-enterprise**
 - [kubeadm: fail when a static Pod patch does not produce a Pod](https://github.com/kubernetes/kubernetes/pull/145064) in **kubernetes/kubernetes**
 - [Document ProcessContainer termination waits](https://github.com/microsoft/mxc/pull/1908) in **microsoft/mxc**
 - [Re-queue Issuer/ClusterIssuer on ACME DNS-01 solver Secret events](https://github.com/cert-manager/cert-manager/pull/9042) in **cert-manager/cert-manager**
-- [AWS DynamoDB Scaler: Return an error for a mistyped expressionAttributeValues value](https://github.com/kedacore/keda/pull/8480) in **kedacore/keda**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

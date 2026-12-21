@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix: stop a stray comma from moving the pointer to the wrong point](https://github.com/openclaw/Peekaboo/pull/1244) in **openclaw/Peekaboo**
 - [[5.0] Ignore JPARS query hints that load a class by name](https://github.com/eclipse-ee4j/eclipselink/pull/2868) in **eclipse-ee4j/eclipselink**
 - [New version: Wiremux.Wiremux version 0.12.0](https://github.com/microsoft/winget-pkgs/pull/507589) in **microsoft/winget-pkgs**
 - [fix: do not treat every GitHub message as a missing pull request](https://github.com/sherlock-project/sherlock/pull/3194) in **sherlock-project/sherlock**
 - [Cap the tunnelblickd client wait with CLOCK_UPTIME_RAW](https://github.com/Tunnelblick/Tunnelblick/pull/968) in **Tunnelblick/Tunnelblick**
 - [[process][linux]: use the SigQ queued count for pending signals](https://github.com/shirou/gopsutil/pull/2240) in **shirou/gopsutil**
-- [fix: refuse a Teams callback that has no Entra tenant](https://github.com/openclaw/openclaw-enterprise/pull/8927) in **openclaw/openclaw-enterprise**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 682 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 683 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

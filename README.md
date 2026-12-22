@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [Keep the routing context when a bearer access token is decrypted](https://github.com/quarkusio/quarkus/pull/58815) in **quarkusio/quarkus**
+- [fix(linux): match unlock signals for this session only](https://github.com/steipete/Nameplate/pull/52) in **steipete/Nameplate**
 - [[5.0] Register remote data classes separately from commands](https://github.com/eclipse-ee4j/eclipselink/pull/3235) in **eclipse-ee4j/eclipselink**
 - [New version: Patchloom.Patchloom version 0.40.1](https://github.com/microsoft/winget-pkgs/pull/512832) in **microsoft/winget-pkgs**
 - [Appearance: option to left-click the menu bar icon to connect](https://github.com/Tunnelblick/Tunnelblick/pull/976) in **Tunnelblick/Tunnelblick**
 - [fix: stop a stray comma from moving the pointer to the wrong point](https://github.com/openclaw/Peekaboo/pull/1244) in **openclaw/Peekaboo**
-- [fix: do not treat every GitHub message as a missing pull request](https://github.com/sherlock-project/sherlock/pull/3194) in **sherlock-project/sherlock**
-- [[process][linux]: use the SigQ queued count for pending signals](https://github.com/shirou/gopsutil/pull/2240) in **shirou/gopsutil**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

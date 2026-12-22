@@ -44,8 +44,8 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [[5.0] Register remote data classes separately from commands](https://github.com/eclipse-ee4j/eclipselink/pull/3235) in **eclipse-ee4j/eclipselink**
 - [New version: Patchloom.Patchloom version 0.40.1](https://github.com/microsoft/winget-pkgs/pull/512832) in **microsoft/winget-pkgs**
-- [[6.0] Invalidate the server cache after a protected bulk update](https://github.com/eclipse-ee4j/eclipselink/pull/3219) in **eclipse-ee4j/eclipselink**
 - [Appearance: option to left-click the menu bar icon to connect](https://github.com/Tunnelblick/Tunnelblick/pull/976) in **Tunnelblick/Tunnelblick**
 - [fix: stop a stray comma from moving the pointer to the wrong point](https://github.com/openclaw/Peekaboo/pull/1244) in **openclaw/Peekaboo**
 - [fix: do not treat every GitHub message as a missing pull request](https://github.com/sherlock-project/sherlock/pull/3194) in **sherlock-project/sherlock**

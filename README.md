@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix: stop peekaboo move from crashing on huge coordinates](https://github.com/openclaw/Peekaboo/pull/1306) in **openclaw/Peekaboo**
+- [fix(macos): keep attention borders on connected displays](https://github.com/steipete/Nameplate/pull/69) in **steipete/Nameplate**
+- [Fix a possible panic in the Cloudflare DNS-01 zone walk](https://github.com/cert-manager/cert-manager/pull/9727) in **cert-manager/cert-manager**
 - [Keep the routing context when a bearer access token is decrypted](https://github.com/quarkusio/quarkus/pull/58815) in **quarkusio/quarkus**
-- [fix(linux): match unlock signals for this session only](https://github.com/steipete/Nameplate/pull/52) in **steipete/Nameplate**
 - [[5.0] Register remote data classes separately from commands](https://github.com/eclipse-ee4j/eclipselink/pull/3235) in **eclipse-ee4j/eclipselink**
 - [New version: Patchloom.Patchloom version 0.40.1](https://github.com/microsoft/winget-pkgs/pull/512832) in **microsoft/winget-pkgs**
-- [Appearance: option to left-click the menu bar icon to connect](https://github.com/Tunnelblick/Tunnelblick/pull/976) in **Tunnelblick/Tunnelblick**
-- [fix: stop a stray comma from moving the pointer to the wrong point](https://github.com/openclaw/Peekaboo/pull/1244) in **openclaw/Peekaboo**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 683 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 684 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

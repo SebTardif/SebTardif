@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix(browser): read the checked advanced-model radio instead of the combined Model opener](https://github.com/steipete/oracle/pull/583) in **steipete/oracle**
+- [installer: Replace tunnelblickd.plist without deleting it first](https://github.com/Tunnelblick/Tunnelblick/pull/972) in **Tunnelblick/Tunnelblick**
+- [Preserve exception cause when hub kernel loading fails](https://github.com/huggingface/transformers/pull/47370) in **huggingface/transformers**
+- [fix: probe listenLocal web TLS over HTTPS](https://github.com/prometheus-operator/prometheus-operator/pull/9068) in **prometheus-operator/prometheus-operator**
 - [Keep a failed log write from exiting Pane](https://github.com/greenfield-inc/Pane/pull/2106) in **greenfield-inc/Pane**
 - [New version: Patchloom.Patchloom version 0.40.0](https://github.com/microsoft/winget-pkgs/pull/512586) in **microsoft/winget-pkgs**
-- [fix: stop peekaboo move from crashing on huge coordinates](https://github.com/openclaw/Peekaboo/pull/1306) in **openclaw/Peekaboo**
-- [fix(macos): keep attention borders on connected displays](https://github.com/steipete/Nameplate/pull/69) in **steipete/Nameplate**
-- [Fix a possible panic in the Cloudflare DNS-01 zone walk](https://github.com/cert-manager/cert-manager/pull/9727) in **cert-manager/cert-manager**
-- [Keep the routing context when a bearer access token is decrypted](https://github.com/quarkusio/quarkus/pull/58815) in **quarkusio/quarkus**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

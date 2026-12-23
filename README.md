@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [New version: Patchloom.Patchloom version 0.40.0](https://github.com/microsoft/winget-pkgs/pull/512586) in **microsoft/winget-pkgs**
 - [fix: stop peekaboo move from crashing on huge coordinates](https://github.com/openclaw/Peekaboo/pull/1306) in **openclaw/Peekaboo**
 - [fix(macos): keep attention borders on connected displays](https://github.com/steipete/Nameplate/pull/69) in **steipete/Nameplate**
 - [Fix a possible panic in the Cloudflare DNS-01 zone walk](https://github.com/cert-manager/cert-manager/pull/9727) in **cert-manager/cert-manager**
 - [Keep the routing context when a bearer access token is decrypted](https://github.com/quarkusio/quarkus/pull/58815) in **quarkusio/quarkus**
 - [[5.0] Register remote data classes separately from commands](https://github.com/eclipse-ee4j/eclipselink/pull/3235) in **eclipse-ee4j/eclipselink**
-- [New version: Patchloom.Patchloom version 0.40.1](https://github.com/microsoft/winget-pkgs/pull/512832) in **microsoft/winget-pkgs**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

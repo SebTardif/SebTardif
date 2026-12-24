@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix(companion): close a viewer upgrade that outgrows its lease check](https://github.com/milind-soni/OpenMausBot/pull/9029) in **milind-soni/OpenMausBot**
+- [fix: keep mute time interval names when no periods are set](https://github.com/prometheus-operator/prometheus-operator/pull/9138) in **prometheus-operator/prometheus-operator**
+- [fix: report incomplete typing when a delayed type is cancelled](https://github.com/openclaw/Peekaboo/pull/1328) in **openclaw/Peekaboo**
+- [fix: stop calendar conflicts from calling an unread calendar free](https://github.com/openclaw/gogcli/pull/1440) in **openclaw/gogcli**
 - [fix: keep an unsent prompt steer out of the session](https://github.com/openclaw/acpx/pull/1181) in **openclaw/acpx**
-- [fix: keep another model's thinking out of a resumed streaming session](https://github.com/openclaw/Peekaboo/pull/1323) in **openclaw/Peekaboo**
-- [fix(docs): do not replay image inserts after server errors](https://github.com/openclaw/gogcli/pull/1435) in **openclaw/gogcli**
 - [[6.0] Filter classes read from a serialized column](https://github.com/eclipse-ee4j/eclipselink/pull/3241) in **eclipse-ee4j/eclipselink**
-- [fix(agent): default an empty install command and join collection URLs](https://github.com/dsx-ai-factory/nvke/pull/2228) in **dsx-ai-factory/nvke**
-- [fix(browser): read the checked advanced-model radio instead of the combined Model opener](https://github.com/steipete/oracle/pull/583) in **steipete/oracle**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 688 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 691 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

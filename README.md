@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix: keep an unsent prompt steer out of the session](https://github.com/openclaw/acpx/pull/1181) in **openclaw/acpx**
+- [fix: keep another model's thinking out of a resumed streaming session](https://github.com/openclaw/Peekaboo/pull/1323) in **openclaw/Peekaboo**
+- [fix(docs): do not replay image inserts after server errors](https://github.com/openclaw/gogcli/pull/1435) in **openclaw/gogcli**
+- [[6.0] Filter classes read from a serialized column](https://github.com/eclipse-ee4j/eclipselink/pull/3241) in **eclipse-ee4j/eclipselink**
+- [fix(agent): default an empty install command and join collection URLs](https://github.com/dsx-ai-factory/nvke/pull/2228) in **dsx-ai-factory/nvke**
 - [fix(browser): read the checked advanced-model radio instead of the combined Model opener](https://github.com/steipete/oracle/pull/583) in **steipete/oracle**
-- [installer: Replace tunnelblickd.plist without deleting it first](https://github.com/Tunnelblick/Tunnelblick/pull/972) in **Tunnelblick/Tunnelblick**
-- [Preserve exception cause when hub kernel loading fails](https://github.com/huggingface/transformers/pull/47370) in **huggingface/transformers**
-- [fix: probe listenLocal web TLS over HTTPS](https://github.com/prometheus-operator/prometheus-operator/pull/9068) in **prometheus-operator/prometheus-operator**
-- [Keep a failed log write from exiting Pane](https://github.com/greenfield-inc/Pane/pull/2106) in **greenfield-inc/Pane**
-- [New version: Patchloom.Patchloom version 0.40.0](https://github.com/microsoft/winget-pkgs/pull/512586) in **microsoft/winget-pkgs**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 684 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 688 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

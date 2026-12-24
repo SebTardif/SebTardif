@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [fix(companion): close a viewer upgrade that outgrows its lease check](https://github.com/milind-soni/OpenMausBot/pull/9029) in **milind-soni/OpenMausBot**
+- [New version: Wiremux.Wiremux version 0.12.1](https://github.com/microsoft/winget-pkgs/pull/516562) in **microsoft/winget-pkgs**
+- [fix: report inherited Drive permissions as skipped](https://github.com/openclaw/gogcli/pull/1443) in **openclaw/gogcli**
 - [fix: keep mute time interval names when no periods are set](https://github.com/prometheus-operator/prometheus-operator/pull/9138) in **prometheus-operator/prometheus-operator**
-- [fix: report incomplete typing when a delayed type is cancelled](https://github.com/openclaw/Peekaboo/pull/1328) in **openclaw/Peekaboo**
-- [fix: stop calendar conflicts from calling an unread calendar free](https://github.com/openclaw/gogcli/pull/1440) in **openclaw/gogcli**
-- [fix: keep an unsent prompt steer out of the session](https://github.com/openclaw/acpx/pull/1181) in **openclaw/acpx**
-- [[6.0] Filter classes read from a serialized column](https://github.com/eclipse-ee4j/eclipselink/pull/3241) in **eclipse-ee4j/eclipselink**
+- [fix(companion): say when the control page cannot read paired phones](https://github.com/milind-soni/OpenMausBot/pull/10560) in **milind-soni/OpenMausBot**
+- [[6.0] Require Kryo registration before reading a class name](https://github.com/eclipse-ee4j/eclipselink/pull/3240) in **eclipse-ee4j/eclipselink**
+- [docs: use single-branch blobless clones for source installs](https://github.com/openclaw/openclaw/pull/227372) in **openclaw/openclaw**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 691 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 693 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [[6.0] Stop sharing a Calendar on daily cache invalidation](https://github.com/eclipse-ee4j/eclipselink/pull/3291) in **eclipse-ee4j/eclipselink**
 - [updater: Restore the app from L_AS_T/Tunnelblick-old.app](https://github.com/Tunnelblick/Tunnelblick/pull/977) in **Tunnelblick/Tunnelblick**
 - [New version: Wiremux.Wiremux version 0.12.3](https://github.com/microsoft/winget-pkgs/pull/516951) in **microsoft/winget-pkgs**
 - [fix: keep saved reasoning out of streaming resume](https://github.com/openclaw/Peekaboo/pull/1329) in **openclaw/Peekaboo**
 - [fix: stop local transcription when its deadline passes](https://github.com/steipete/summarize/pull/677) in **steipete/summarize**
 - [fix: keep the cwd filter when session list cannot start the agent](https://github.com/openclaw/acpx/pull/1183) in **openclaw/acpx**
-- [[6.0] Release the deferred lock when an object build gives up](https://github.com/eclipse-ee4j/eclipselink/pull/3290) in **eclipse-ee4j/eclipselink**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

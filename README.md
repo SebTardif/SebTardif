@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [fix: stop local transcription when its deadline passes](https://github.com/steipete/summarize/pull/677) in **steipete/summarize**
 - [New version: Wiremux.Wiremux version 0.12.1](https://github.com/microsoft/winget-pkgs/pull/516562) in **microsoft/winget-pkgs**
+- [fix: keep the cwd filter when session list cannot start the agent](https://github.com/openclaw/acpx/pull/1183) in **openclaw/acpx**
+- [[6.0] Release the deferred lock when an object build gives up](https://github.com/eclipse-ee4j/eclipselink/pull/3290) in **eclipse-ee4j/eclipselink**
 - [fix: report inherited Drive permissions as skipped](https://github.com/openclaw/gogcli/pull/1443) in **openclaw/gogcli**
 - [fix: keep mute time interval names when no periods are set](https://github.com/prometheus-operator/prometheus-operator/pull/9138) in **prometheus-operator/prometheus-operator**
-- [fix(companion): say when the control page cannot read paired phones](https://github.com/milind-soni/OpenMausBot/pull/10560) in **milind-soni/OpenMausBot**
-- [[6.0] Require Kryo registration before reading a class name](https://github.com/eclipse-ee4j/eclipselink/pull/3240) in **eclipse-ee4j/eclipselink**
-- [docs: use single-branch blobless clones for source installs](https://github.com/openclaw/openclaw/pull/227372) in **openclaw/openclaw**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 693 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 694 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

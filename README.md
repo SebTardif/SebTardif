@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [updater: Restore the app from L_AS_T/Tunnelblick-old.app](https://github.com/Tunnelblick/Tunnelblick/pull/977) in **Tunnelblick/Tunnelblick**
+- [New version: Wiremux.Wiremux version 0.12.3](https://github.com/microsoft/winget-pkgs/pull/516951) in **microsoft/winget-pkgs**
+- [fix: keep saved reasoning out of streaming resume](https://github.com/openclaw/Peekaboo/pull/1329) in **openclaw/Peekaboo**
 - [fix: stop local transcription when its deadline passes](https://github.com/steipete/summarize/pull/677) in **steipete/summarize**
-- [New version: Wiremux.Wiremux version 0.12.1](https://github.com/microsoft/winget-pkgs/pull/516562) in **microsoft/winget-pkgs**
 - [fix: keep the cwd filter when session list cannot start the agent](https://github.com/openclaw/acpx/pull/1183) in **openclaw/acpx**
 - [[6.0] Release the deferred lock when an object build gives up](https://github.com/eclipse-ee4j/eclipselink/pull/3290) in **eclipse-ee4j/eclipselink**
-- [fix: report inherited Drive permissions as skipped](https://github.com/openclaw/gogcli/pull/1443) in **openclaw/gogcli**
-- [fix: keep mute time interval names when no periods are set](https://github.com/prometheus-operator/prometheus-operator/pull/9138) in **prometheus-operator/prometheus-operator**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 694 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 695 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

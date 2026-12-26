@@ -44,9 +44,9 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [New version: Wiremux.Wiremux version 0.12.3](https://github.com/microsoft/winget-pkgs/pull/516951) in **microsoft/winget-pkgs**
-- [Close the dashboard file when the browser cancels the download](https://github.com/tomtomsatnav/agent-orchestration-standard/pull/9) in **tomtomsatnav/agent-orchestration-standard**
-- [[6.0] Stop sharing a Calendar on daily cache invalidation](https://github.com/eclipse-ee4j/eclipselink/pull/3291) in **eclipse-ee4j/eclipselink**
+- [New version: Wiremux.Wiremux version 0.12.4](https://github.com/microsoft/winget-pkgs/pull/518170) in **microsoft/winget-pkgs**
+- [[6.0] Require an external key for the default password encryptor](https://github.com/eclipse-ee4j/eclipselink/pull/3244) in **eclipse-ee4j/eclipselink**
+- [Hide the live drawer spend row when there is no dollar budget](https://github.com/tomtomsatnav/agent-orchestration-standard/pull/8) in **tomtomsatnav/agent-orchestration-standard**
 - [updater: Restore the app from L_AS_T/Tunnelblick-old.app](https://github.com/Tunnelblick/Tunnelblick/pull/977) in **Tunnelblick/Tunnelblick**
 - [fix: keep saved reasoning out of streaming resume](https://github.com/openclaw/Peekaboo/pull/1329) in **openclaw/Peekaboo**
 - [fix: stop local transcription when its deadline passes](https://github.com/steipete/summarize/pull/677) in **steipete/summarize**

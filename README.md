@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [fix: stop stalled browser media reads](https://github.com/steipete/summarize/pull/678) in **steipete/summarize**
-- [[6.0] Filter classes read from a remote-session transporter](https://github.com/eclipse-ee4j/eclipselink/pull/3247) in **eclipse-ee4j/eclipselink**
-- [New version: Wiremux.Wiremux version 0.12.4](https://github.com/microsoft/winget-pkgs/pull/518170) in **microsoft/winget-pkgs**
+- [fix: stop stalled daemon health and auth probes](https://github.com/steipete/summarize/pull/681) in **steipete/summarize**
+- [[process][windows]: close OpenFiles handles during the call](https://github.com/shirou/gopsutil/pull/2284) in **shirou/gopsutil**
+- [New version: Wiremux.Wiremux version 0.12.5](https://github.com/microsoft/winget-pkgs/pull/518505) in **microsoft/winget-pkgs**
+- [[6.0] Move daily cache expiry callers to LocalTime](https://github.com/eclipse-ee4j/eclipselink/pull/3345) in **eclipse-ee4j/eclipselink**
 - [Hide the live drawer spend row when there is no dollar budget](https://github.com/tomtomsatnav/agent-orchestration-standard/pull/8) in **tomtomsatnav/agent-orchestration-standard**
 - [updater: Restore the app from L_AS_T/Tunnelblick-old.app](https://github.com/Tunnelblick/Tunnelblick/pull/977) in **Tunnelblick/Tunnelblick**
-- [fix: keep saved reasoning out of streaming resume](https://github.com/openclaw/Peekaboo/pull/1329) in **openclaw/Peekaboo**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->

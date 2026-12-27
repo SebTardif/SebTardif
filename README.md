@@ -44,9 +44,9 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [New version: Wiremux.Wiremux version 0.12.6](https://github.com/microsoft/winget-pkgs/pull/519009) in **microsoft/winget-pkgs**
+- [[cpu][windows]: read every group mask on a processor package](https://github.com/shirou/gopsutil/pull/2241) in **shirou/gopsutil**
 - [fix: stop stalled daemon health and auth probes](https://github.com/steipete/summarize/pull/681) in **steipete/summarize**
-- [[process][windows]: close OpenFiles handles during the call](https://github.com/shirou/gopsutil/pull/2284) in **shirou/gopsutil**
-- [New version: Wiremux.Wiremux version 0.12.5](https://github.com/microsoft/winget-pkgs/pull/518505) in **microsoft/winget-pkgs**
 - [[6.0] Move daily cache expiry callers to LocalTime](https://github.com/eclipse-ee4j/eclipselink/pull/3345) in **eclipse-ee4j/eclipselink**
 - [Hide the live drawer spend row when there is no dollar budget](https://github.com/tomtomsatnav/agent-orchestration-standard/pull/8) in **tomtomsatnav/agent-orchestration-standard**
 - [updater: Restore the app from L_AS_T/Tunnelblick-old.app](https://github.com/Tunnelblick/Tunnelblick/pull/977) in **Tunnelblick/Tunnelblick**

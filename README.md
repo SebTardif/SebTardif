@@ -44,7 +44,7 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [New version: Wiremux.Wiremux version 0.12.6](https://github.com/microsoft/winget-pkgs/pull/519009) in **microsoft/winget-pkgs**
+- [New version: Wiremux.Wiremux version 0.12.7](https://github.com/microsoft/winget-pkgs/pull/519437) in **microsoft/winget-pkgs**
 - [[cpu][windows]: read every group mask on a processor package](https://github.com/shirou/gopsutil/pull/2241) in **shirou/gopsutil**
 - [fix: stop stalled daemon health and auth probes](https://github.com/steipete/summarize/pull/681) in **steipete/summarize**
 - [[6.0] Move daily cache expiry callers to LocalTime](https://github.com/eclipse-ee4j/eclipselink/pull/3345) in **eclipse-ee4j/eclipselink**

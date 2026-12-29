@@ -44,16 +44,16 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [New version: Wiremux.Wiremux version 0.12.8](https://github.com/microsoft/winget-pkgs/pull/520168) in **microsoft/winget-pkgs**
+- [[mem][windows]: keep swap at zero when the commit limit is below RAM](https://github.com/shirou/gopsutil/pull/2280) in **shirou/gopsutil**
+- [fix: do not report Start with Windows as off when the logon task remains](https://github.com/openclaw/openclaw-windows-node/pull/2537) in **openclaw/openclaw-windows-node**
+- [New version: Wiremux.Wiremux version 0.12.9](https://github.com/microsoft/winget-pkgs/pull/520456) in **microsoft/winget-pkgs**
+- [fix: publish the webhook CA bundle before init-ca rolls pods](https://github.com/dsx-ai-factory/run-ai/pull/6247) in **dsx-ai-factory/run-ai**
 - [[6.0] Invalidate protected cache after a relationship bulk update](https://github.com/eclipse-ee4j/eclipselink/pull/3453) in **eclipse-ee4j/eclipselink**
-- [[cpu][windows]: read every group mask on a processor package](https://github.com/shirou/gopsutil/pull/2241) in **shirou/gopsutil**
 - [fix: stop stalled daemon health and auth probes](https://github.com/steipete/summarize/pull/681) in **steipete/summarize**
-- [Hide the live drawer spend row when there is no dollar budget](https://github.com/tomtomsatnav/agent-orchestration-standard/pull/8) in **tomtomsatnav/agent-orchestration-standard**
-- [updater: Restore the app from L_AS_T/Tunnelblick-old.app](https://github.com/Tunnelblick/Tunnelblick/pull/977) in **Tunnelblick/Tunnelblick**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 695 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 696 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

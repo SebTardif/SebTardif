@@ -44,10 +44,10 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [New version: Wiremux.Wiremux version 0.12.7](https://github.com/microsoft/winget-pkgs/pull/519437) in **microsoft/winget-pkgs**
+- [New version: Wiremux.Wiremux version 0.12.8](https://github.com/microsoft/winget-pkgs/pull/520168) in **microsoft/winget-pkgs**
+- [[6.0] Invalidate protected cache after a relationship bulk update](https://github.com/eclipse-ee4j/eclipselink/pull/3453) in **eclipse-ee4j/eclipselink**
 - [[cpu][windows]: read every group mask on a processor package](https://github.com/shirou/gopsutil/pull/2241) in **shirou/gopsutil**
 - [fix: stop stalled daemon health and auth probes](https://github.com/steipete/summarize/pull/681) in **steipete/summarize**
-- [[6.0] Move daily cache expiry callers to LocalTime](https://github.com/eclipse-ee4j/eclipselink/pull/3345) in **eclipse-ee4j/eclipselink**
 - [Hide the live drawer spend row when there is no dollar budget](https://github.com/tomtomsatnav/agent-orchestration-standard/pull/8) in **tomtomsatnav/agent-orchestration-standard**
 - [updater: Restore the app from L_AS_T/Tunnelblick-old.app](https://github.com/Tunnelblick/Tunnelblick/pull/977) in **Tunnelblick/Tunnelblick**
 <!-- RECENT-PRS-END -->

@@ -44,7 +44,7 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
-- [fix: keep a later reply that starts like an earlier chat bubble](https://github.com/openclaw/openclaw-windows-node/pull/2540) in **openclaw/openclaw-windows-node**
+- [fix: fail the MSIX storage verdict without engine confirmation](https://github.com/openclaw/openclaw-windows-node/pull/2664) in **openclaw/openclaw-windows-node**
 - [New version: Wiremux.Wiremux version 0.12.11](https://github.com/microsoft/winget-pkgs/pull/522856) in **microsoft/winget-pkgs**
 - [[4.0] Release a deferred merge lock when lookup throws](https://github.com/eclipse-ee4j/eclipselink/pull/3559) in **eclipse-ee4j/eclipselink**
 - [operator attune (0.1.43)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12514) in **redhat-openshift-ecosystem/community-operators-prod**
@@ -53,7 +53,7 @@
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
-Also contributing across the [openclaw](https://github.com/openclaw) org: 701 merged pull requests in 80 repositories.
+Also contributing across the [openclaw](https://github.com/openclaw) org: 703 merged pull requests in 80 repositories.
 <!-- OPENCLAW-STATS-END -->
 
 ## Certifications

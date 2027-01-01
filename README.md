@@ -44,12 +44,12 @@
 ## Recent Open Source Contributions
 
 <!-- RECENT-PRS-START -->
+- [Skip getClass() for same-class exact numbers in doesRelationConform](https://github.com/eclipse-ee4j/eclipselink/pull/3610) in **eclipse-ee4j/eclipselink**
+- [[winservices]: return an error when the service handle is not open](https://github.com/shirou/gopsutil/pull/2250) in **shirou/gopsutil**
 - [fix: fail the MSIX storage verdict without engine confirmation](https://github.com/openclaw/openclaw-windows-node/pull/2664) in **openclaw/openclaw-windows-node**
 - [New version: Wiremux.Wiremux version 0.12.11](https://github.com/microsoft/winget-pkgs/pull/522856) in **microsoft/winget-pkgs**
-- [[4.0] Release a deferred merge lock when lookup throws](https://github.com/eclipse-ee4j/eclipselink/pull/3559) in **eclipse-ee4j/eclipselink**
 - [operator attune (0.1.43)](https://github.com/redhat-openshift-ecosystem/community-operators-prod/pull/12514) in **redhat-openshift-ecosystem/community-operators-prod**
 - [operator attune (0.1.43)](https://github.com/k8s-operatorhub/community-operators/pull/10396) in **k8s-operatorhub/community-operators**
-- [[mem][windows]: keep swap at zero when the commit limit is below RAM](https://github.com/shirou/gopsutil/pull/2280) in **shirou/gopsutil**
 <!-- RECENT-PRS-END -->
 
 <!-- OPENCLAW-STATS-START -->
